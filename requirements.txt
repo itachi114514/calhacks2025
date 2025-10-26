@@ -1,0 +1,140 @@
+addict==2.4.0
+anyio @ file:///home/task_175862240045110/conda-bld/anyio_1758622417185/work
+argon2-cffi @ file:///opt/conda/conda-bld/argon2-cffi_1645000214183/work
+argon2-cffi-bindings @ file:///home/task_175792493655564/conda-bld/argon2-cffi-bindings_1757924979391/work
+asttokens @ file:///croot/asttokens_1743630435401/work
+async-lru @ file:///croot/async-lru_1699554519285/work
+attrs @ file:///croot/attrs_1734533101012/work
+babel @ file:///croot/babel_1737454360933/work
+beautifulsoup4 @ file:///croot/beautifulsoup4-split_1756453090369/work
+bleach @ file:///croot/bleach_1732290411627/work
+brotlicffi @ file:///croot/brotlicffi_1736182461069/work
+certifi==2025.10.5
+cffi @ file:///croot/cffi_1736182485317/work
+charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
+comm==0.2.3
+ConfigArgParse==1.7.1
+contourpy==1.3.3
+cycler==0.12.1
+dash==3.2.0
+debugpy @ file:///home/task_175706710642905/conda-bld/debugpy_1757067121571/work
+decorator @ file:///home/task_175734035162575/conda-bld/decorator_1757341232127/work
+defusedxml @ file:///tmp/build/80754af9/defusedxml_1615228127516/work
+executing @ file:///home/task_175706124557094/conda-bld/executing_1757061259817/work
+fastjsonschema==2.21.2
+filelock==3.19.1
+fonttools==4.60.1
+fsspec==2025.9.0
+h11 @ file:///croot/h11_1748442006460/work
+httpcore @ file:///croot/httpcore_1748526048470/work
+httpx @ file:///croot/httpx_1746747840559/work
+idna @ file:///croot/idna_1714398848350/work
+ipykernel @ file:///home/task_175758336750008/conda-bld/ipykernel_1757583382803/work
+ipython==9.6.0
+ipython_pygments_lexers @ file:///croot/ipython_pygments_lexers_1744753235686/work
+ipywidgets==8.1.7
+jedi @ file:///croot/jedi_1733987392413/work
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+joblib==1.5.2
+json5 @ file:///croot/json5_1730786798687/work
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+jupyter-events @ file:///croot/jupyter_events_1741184577592/work
+jupyter-lsp @ file:///croot/jupyter-lsp-meta_1745827015155/work
+jupyter_client @ file:///croot/jupyter_client_1737570961872/work
+jupyter_core @ file:///croot/jupyter_core_1751991368470/work
+jupyter_server @ file:///croot/jupyter_server_1751996616172/work
+jupyter_server_terminals @ file:///croot/jupyter_server_terminals_1744706698694/work
+jupyterlab @ file:///home/task_175812492765234/conda-bld/jupyterlab_1758125004017/work
+jupyterlab_pygments @ file:///croot/jupyterlab_pygments_1741124142640/work
+jupyterlab_server @ file:///croot/jupyterlab_server_1725865349919/work
+jupyterlab_widgets==3.0.15
+kiwisolver==1.4.9
+lap==0.5.12
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.6
+matplotlib-inline @ file:///home/task_175851944441289/conda-bld/matplotlib-inline_1758520101789/work
+mistune @ file:///croot/mistune_1741124011532/work
+mpmath==1.3.0
+nbclient @ file:///croot/nbclient_1741123995822/work
+nbconvert @ file:///croot/nbconvert-meta_1741184653315/work
+nbformat @ file:///croot/nbformat_1728049424075/work
+nest-asyncio @ file:///croot/nest-asyncio_1708532673751/work
+networkx==3.5
+notebook @ file:///croot/notebook_1756709302552/work
+notebook_shim @ file:///croot/notebook-shim_1741707758683/work
+numpy==1.26.4
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cufft-cu12==11.3.3.83
+nvidia-cufile-cu12==1.13.1.3
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+nvidia-cusparselt-cu12==0.7.1
+nvidia-nccl-cu12==2.27.3
+nvidia-nvjitlink-cu12==12.8.93
+nvidia-nvtx-cu12==12.8.90
+open3d==0.19.0
+opencv-python==4.12.0.88
+overrides @ file:///croot/overrides_1699371140756/work
+packaging @ file:///croot/packaging_1753775359799/work
+pandas==2.3.3
+pandocfilters @ file:///home/task_175697771096564/conda-bld/pandocfilters_1756977754797/work
+parso==0.8.5
+pexpect @ file:///croot/pexpect_1750072593878/work
+pillow==11.3.0
+platformdirs==4.4.0
+polars==1.34.0
+polars-runtime-32==1.34.0
+prometheus_client @ file:///croot/prometheus_client_1744271615306/work
+prompt_toolkit==3.0.52
+psutil @ file:///home/task_175710403608886/conda-bld/psutil_1757104541537/work
+ptyprocess @ file:///tmp/build/80754af9/ptyprocess_1609355006118/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl
+pure_eval @ file:///home/task_175706703828594/conda-bld/pure_eval_1757067053474/work
+pycparser @ file:///home/task_175749606196006/conda-bld/pycparser_1757496076770/work
+Pygments==2.19.2
+pyorbbecsdk @ file:///home/itachi/Projects/python/calhacks/pyorbbecsdk-2.0.13-cp311-cp311-linux_x86_64.whl#sha256=69268f6fa03499261f625a523ad181da4668a3a5fea5e74133e86df06e794406
+pyparsing==3.2.5
+pyquaternion==0.9.9
+PySocks @ file:///work/ci_py311/pysocks_1676822712504/work
+python-dateutil @ file:///croot/python-dateutil_1716495738603/work
+python-json-logger @ file:///croot/python-json-logger_1734370021104/work
+pytz==2025.2
+PyYAML==6.0.3
+pyzmq @ file:///home/task_175810349686595/conda-bld/pyzmq_1758103934047/work
+referencing==0.36.2
+requests @ file:///croot/requests_1756709366904/work
+rfc3339-validator @ file:///croot/rfc3339-validator_1683077044675/work
+rfc3986-validator @ file:///croot/rfc3986-validator_1683058983515/work
+rpds-py==0.27.1
+scikit-learn==1.7.2
+scipy==1.16.2
+Send2Trash @ file:///croot/send2trash_1736540790175/work
+six @ file:///croot/six_1744271502820/work
+sniffio @ file:///croot/sniffio_1705431295498/work
+soupsieve @ file:///croot/soupsieve_1696347547217/work
+stack_data @ file:///home/task_175706683579810/conda-bld/stack_data_1757067036897/work
+sympy==1.14.0
+terminado @ file:///home/task_175793485199819/conda-bld/terminado_1757934866981/work
+threadpoolctl==3.6.0
+tinycss2 @ file:///croot/tinycss2_1738337643607/work
+torch==2.8.0
+torchvision==0.23.0
+tornado @ file:///croot/tornado_1748956929273/work
+tqdm==4.67.1
+traitlets @ file:///croot/traitlets_1718227057033/work
+triton==3.4.0
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata==2025.2
+ultralytics==8.3.205
+ultralytics-thop==2.0.17
+urllib3 @ file:///croot/urllib3_1750775463400/work
+wcwidth==0.2.14
+webencodings==0.5.1
+websocket-client @ file:///croot/websocket-client_1715878298792/work
+websockets==15.0.1
+widgetsnbextension==4.0.14
